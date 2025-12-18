@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vocabulaire Japonais - 1500 Mots</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">日本語 Quizz</div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="score-display">Score: <span id="score">0</span></div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Start Screen -->
+            <section id="start-screen" class="screen active">
+                <div class="hero">
+                    <div class="circle-bg"></div>
+                    <h1>Maîtrisez les bases</h1>
+                    <p>Apprenez les 1500 mots les plus utiles du japonais.</p>
+                    <button id="start-btn" class="btn primary-btn">Commencer</button>
+                    <!-- <button id="settings-btn" class="btn secondary-btn">Options</button> -->
+                </div>
+            </section>
+
+            <!-- Quiz Screen -->
+            <section id="quiz-screen" class="screen hidden">
+                <div class="card-container">
+                    <div class="card" id="quiz-card">
+                        <div class="card-face front">
+                            <span class="hint-label">Japonais</span>
+                            <div class="kanji-display" id="question-kanji">--</div>
+                            <div class="kana-display" id="question-kana">--</div>
+                            <div class="romaji-display" id="question-romaji">--</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="options-container" id="options-container">
+                    <!-- Options injected via JS -->
+                </div>
+            </section>
+
+            <!-- Feedback Overlay (Correct/Illicit) -->
+            <div id="feedback-overlay" class="feedback-overlay hidden">
+                <div class="feedback-content">
+                    <div id="feedback-icon"></div>
+                    <div id="feedback-text"></div>
+                    <div id="feedback-detail"></div>
+                    <button id="next-btn" class="btn next-btn">Suivant</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Mode hors-ligne actif • <span id="total-words">50</span> mots</p>
+        </footer>
+    </div>
+
+    <script src="vocab.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
